@@ -234,18 +234,3 @@ namespace = {
 }
 ```
 
----
-
-## 🎤 Interview Talking Points
-
-- *"I built a Text-to-Pandas system — the LLM generates executable Python code, not just text answers"*
-- *"I implemented a self-correction loop — if generated code throws an error, the error is fed back to the LLM to fix it"*
-- *"I used schema-aware prompting — the LLM is given column names, data types, and sample rows so it never hallucinates column names"*
-- *"The execution is sandboxed — the LLM only has access to df, pandas, and numpy — it cannot run system commands"*
-- *"This is a Mini-RAG pattern — instead of vector retrieval, I use code execution for exact, reproducible answers"*
-
----
-
-## 📄 License
-
-MIT License — free to use, modify, and distribute.
